@@ -3,7 +3,7 @@
 
   <PropertyGroup>
     <!-- Target modern framework -->
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <!-- Always use latest C# features -->
     <LangVersion>latest</LangVersion>
     <!-- Enable nullable reference types -->
